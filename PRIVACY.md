@@ -3,7 +3,7 @@
 _Effective date: 28 May 2026_
 
 Shortcut Key Pro ("the app") is built and published by Lokesh
-(lalanvivek1991@gmail.com). This page explains exactly what data
+(techyogis.co@gmail.com). This page explains exactly what data
 the app does and does not handle.
 
 ## What the app stores on your device
@@ -78,6 +78,6 @@ date above will change.
 
 ## Contact
 
-**Email:** lalanvivek1991@gmail.com
+**Email:** techyogis.co@gmail.com
 
 **Source:** https://github.com/LokeshAlgoDev/shortcut-key-pro
